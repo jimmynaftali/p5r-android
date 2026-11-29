@@ -54,7 +54,7 @@ bool narrow_pass_barrier() {
 #if defined(__ANDROID__)
     static const bool on = [] {
         const char* e = std::getenv("NX_PASS_BARRIER_NARROW");
-        return e && e[0] != '0');
+        return e && e[0] != '0';
     }();
 #else
     static const bool on = std::getenv("NX_PASS_BARRIER_NARROW") != nullptr;
